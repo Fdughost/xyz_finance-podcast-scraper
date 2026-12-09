@@ -1,6 +1,6 @@
 {
-  "date": "2026-12-08",
-  "generated_at": "2026-12-08 15:23 CST",
+  "date": "2026-12-09",
+  "generated_at": "2026-12-09 14:19 CST",
   "podcasts": [
     {
       "podcast_id": "611719d3cb0b82e1df0ad29e",
@@ -8,13 +8,13 @@
       "name": "无人知晓",
       "category": "独立节目",
       "company": "孟岩",
-      "subs": 1945541,
-      "delta_7d": 6432,
-      "delta_30d": 29212,
+      "subs": 1946390,
+      "delta_7d": 7281,
+      "delta_30d": 28815,
       "latest_episode": "E46 我们从未看见彼此",
       "latest_date": "2026-08-25",
-      "plays": 849151,
-      "interactions": 25599,
+      "plays": 851549,
+      "interactions": 25651,
       "duration": "1:20:36"
     },
     {
@@ -23,13 +23,13 @@
       "name": "商业就是这样",
       "category": "其他金融机构",
       "company": "第一财经",
-      "subs": 861414,
-      "delta_7d": 972,
-      "delta_30d": 5828,
+      "subs": 861547,
+      "delta_7d": 1105,
+      "delta_30d": 5540,
       "latest_episode": "特番｜当屏幕不只是电视，新型显示技术已经走到哪里了？",
       "latest_date": "2026-12-04",
-      "plays": 14230,
-      "interactions": 46,
+      "plays": 16000,
+      "interactions": 48,
       "duration": "49:55"
     },
     {
@@ -38,13 +38,13 @@
       "name": "面基",
       "category": "独立节目",
       "company": "老钱",
-      "subs": 759112,
-      "delta_7d": 3131,
-      "delta_30d": 12561,
+      "subs": 759694,
+      "delta_7d": 3713,
+      "delta_30d": 12607,
       "latest_episode": "确定的未来约等于死亡，玩得要嗨！我的朋友",
       "latest_date": "2026-12-07",
-      "plays": 22391,
-      "interactions": 490,
+      "plays": 43291,
+      "interactions": 798,
       "duration": "1:34:20"
     },
     {
@@ -53,14 +53,14 @@
       "name": "起朱楼宴宾客",
       "category": "独立节目",
       "company": "大卫翁",
-      "subs": 470058,
-      "delta_7d": 1332,
-      "delta_30d": 7660,
-      "latest_episode": "191.想理解今日创新药，得先读懂百年抗癌史",
-      "latest_date": "2026-12-01",
-      "plays": 27822,
-      "interactions": 264,
-      "duration": "1:26:58"
+      "subs": 470313,
+      "delta_7d": 1587,
+      "delta_30d": 7656,
+      "latest_episode": "192.AI信贷：当“六个钱包”枯竭之后｜对话昌明",
+      "latest_date": "2026-12-08",
+      "plays": 13274,
+      "interactions": 278,
+      "duration": "1:58:50"
     },
     {
       "podcast_id": "66ed1e69dbf9bb012f843e39",
@@ -68,13 +68,13 @@
       "name": "大方谈钱",
       "category": "公募基金",
       "company": "华夏基金",
-      "subs": 269188,
-      "delta_7d": 1177,
-      "delta_30d": 5396,
+      "subs": 269320,
+      "delta_7d": 1309,
+      "delta_30d": 5321,
       "latest_episode": "AI短剧浪潮：一场内容工业化的颠覆",
       "latest_date": "2026-11-29",
-      "plays": 17404,
-      "interactions": 127,
+      "plays": 17849,
+      "interactions": 131,
       "duration": "53:08"
     },
     {
@@ -83,13 +83,13 @@
       "name": "厚雪长波",
       "category": "其他金融机构",
       "company": "雪球财富",
-      "subs": 211440,
-      "delta_7d": 2371,
-      "delta_30d": 6751,
+      "subs": 211659,
+      "delta_7d": 2590,
+      "delta_30d": 6707,
       "latest_episode": "人生与财富不会一直向上：该怎么把下滑期过成蓄力期？",
       "latest_date": "2026-12-06",
-      "plays": 10768,
-      "interactions": 93,
+      "plays": 14838,
+      "interactions": 113,
       "duration": "1:01:41"
     },
     {
@@ -98,13 +98,13 @@
       "name": "投资ABC",
       "category": "独立节目",
       "company": "有知有行",
-      "subs": 209052,
-      "delta_7d": 1628,
-      "delta_30d": 7711,
+      "subs": 209254,
+      "delta_7d": 1830,
+      "delta_30d": 7697,
       "latest_episode": "E69 聊聊被动投资：我既不择时、也不选股，怎么一点也没少操心？",
       "latest_date": "2026-12-07",
-      "plays": 8345,
-      "interactions": 140,
+      "plays": 12147,
+      "interactions": 201,
       "duration": "1:00:02"
     },
     {
@@ -113,13 +113,13 @@
       "name": "听懂涨声",
       "category": "独立节目",
       "company": "天楠",
-      "subs": 201525,
-      "delta_7d": 1767,
-      "delta_30d": 8738,
+      "subs": 201723,
+      "delta_7d": 1965,
+      "delta_30d": 8780,
       "latest_episode": "对话猫草：当代家庭的幸福感消失了吗？",
       "latest_date": "2026-12-08",
-      "plays": 3895,
-      "interactions": 88,
+      "plays": 10932,
+      "interactions": 230,
       "duration": "1:18:20"
     },
     {
@@ -128,12 +128,12 @@
       "name": "中金研究院",
       "category": "其他金融机构",
       "company": "中金公司",
-      "subs": 197469,
-      "delta_7d": 1208,
-      "delta_30d": 5121,
+      "subs": 197601,
+      "delta_7d": 1340,
+      "delta_30d": 5098,
       "latest_episode": "episode 64｜中金机器人播客 欧拉万象周顺波：探索家用机器人的商业闭环",
       "latest_date": "2026-11-26",
-      "plays": 1852,
+      "plays": 1916,
       "interactions": 14,
       "duration": "1:15:26"
     },
@@ -143,12 +143,12 @@
       "name": "中欧基金",
       "category": "公募基金",
       "company": "中欧基金",
-      "subs": 185128,
-      "delta_7d": 9679,
-      "delta_30d": 22499,
+      "subs": 185313,
+      "delta_7d": 9864,
+      "delta_30d": 21197,
       "latest_episode": "69.机器人行情忽上忽下，是谁在按动「电梯」？",
       "latest_date": "2026-12-03",
-      "plays": 13080,
+      "plays": 13500,
       "interactions": 32,
       "duration": "24:48"
     },
@@ -158,12 +158,12 @@
       "name": "三点下班",
       "category": "独立节目",
       "company": "李永浩、星辰",
-      "subs": 176012,
-      "delta_7d": 520,
-      "delta_30d": 2745,
+      "subs": 176087,
+      "delta_7d": 595,
+      "delta_30d": 2701,
       "latest_episode": "S5E17丨老黄归来，挽狂澜于既倒？",
       "latest_date": "2026-11-26",
-      "plays": 22607,
+      "plays": 22932,
       "interactions": 187,
       "duration": "54:48"
     },
@@ -173,13 +173,13 @@
       "name": "十分吸引",
       "category": "独立节目",
       "company": "石磊",
-      "subs": 128720,
-      "delta_7d": 754,
-      "delta_30d": 3498,
+      "subs": 128792,
+      "delta_7d": 826,
+      "delta_30d": 3407,
       "latest_episode": "EP.09 从铜关税到AI数据中心，金属如何塑造世界",
       "latest_date": "2026-12-01",
-      "plays": 16403,
-      "interactions": 252,
+      "plays": 17337,
+      "interactions": 263,
       "duration": "1:41:45"
     },
     {
@@ -188,13 +188,13 @@
       "name": "有富同享",
       "category": "公募基金",
       "company": "富国基金",
-      "subs": 126875,
-      "delta_7d": 813,
-      "delta_30d": 4083,
+      "subs": 126947,
+      "delta_7d": 885,
+      "delta_30d": 4030,
       "latest_episode": "一周富盘 |11月A股新开户超201万、美国“黑五”消费达131亿美元、韩国启动股市稳定基金，太空算力到哪一步了？",
       "latest_date": "2026-12-06",
-      "plays": 3590,
-      "interactions": 170,
+      "plays": 4910,
+      "interactions": 190,
       "duration": "12:23"
     },
     {
@@ -203,13 +203,13 @@
       "name": "钱粮胡同FM",
       "category": "独立节目",
       "company": "住在胡同的野人、无聊D、细菌佛",
-      "subs": 126668,
-      "delta_7d": 1640,
-      "delta_30d": 6755,
+      "subs": 126852,
+      "delta_7d": 1824,
+      "delta_30d": 6771,
       "latest_episode": "365.许家印、恒大和土地的故事5-乱世巨星",
       "latest_date": "2026-12-05",
-      "plays": 18219,
-      "interactions": 173,
+      "plays": 22219,
+      "interactions": 220,
       "duration": "1:31:59"
     },
     {
@@ -218,13 +218,13 @@
       "name": "和盘托出",
       "category": "其他金融机构",
       "company": "蚂蚁财富",
-      "subs": 88991,
-      "delta_7d": 1733,
-      "delta_30d": 8259,
+      "subs": 89224,
+      "delta_7d": 1966,
+      "delta_30d": 8366,
       "latest_episode": "黄仁勋闪电回归! 硅谷贵圈撤了创始人又请神归位, 已经成了习俗?",
       "latest_date": "2026-11-25",
-      "plays": 21552,
-      "interactions": 172,
+      "plays": 21772,
+      "interactions": 173,
       "duration": "1:15:21"
     },
     {
@@ -233,12 +233,12 @@
       "name": "人间钱话",
       "category": "公募基金",
       "company": "天弘基金",
-      "subs": 45764,
-      "delta_7d": 148,
-      "delta_30d": 694,
+      "subs": 45784,
+      "delta_7d": 168,
+      "delta_30d": 697,
       "latest_episode": "E50 科技股复盘与展望：A杀行情，有可能躲过吗？",
       "latest_date": "2026-11-25",
-      "plays": 3247,
+      "plays": 3310,
       "interactions": 36,
       "duration": "1:04:00"
     },
@@ -248,12 +248,12 @@
       "name": "The Wanderers 流浪者",
       "category": "独立节目",
       "company": "zjyiran、Jason_NDV、Vincent-Lu",
-      "subs": 40717,
-      "delta_7d": 263,
-      "delta_30d": 746,
+      "subs": 40736,
+      "delta_7d": 282,
+      "delta_30d": 749,
       "latest_episode": "股灾结束了吗？漫漫长夜还是有望逆转？",
       "latest_date": "2026-11-28",
-      "plays": 18737,
+      "plays": 19064,
       "interactions": 220,
       "duration": "1:04:26"
     },
@@ -263,13 +263,13 @@
       "name": "深度求真",
       "category": "公募基金",
       "company": "大成基金",
-      "subs": 38130,
-      "delta_7d": 1202,
-      "delta_30d": 2389,
+      "subs": 38964,
+      "delta_7d": 2036,
+      "delta_30d": 3222,
       "latest_episode": "26.重读《反脆弱》：给账户留余量，也是给人生留余地",
       "latest_date": "2026-12-08",
-      "plays": 767,
-      "interactions": 26,
+      "plays": 1789,
+      "interactions": 70,
       "duration": "26:30"
     },
     {
@@ -278,13 +278,13 @@
       "name": "茶水间经济学",
       "category": "公募基金",
       "company": "易方达基金",
-      "subs": 32237,
-      "delta_7d": 724,
-      "delta_30d": 4558,
+      "subs": 32412,
+      "delta_7d": 899,
+      "delta_30d": 4627,
       "latest_episode": "产品卖出去了，生意留下来了吗？聊聊中国企业出海",
       "latest_date": "2026-11-29",
-      "plays": 6993,
-      "interactions": 385,
+      "plays": 8283,
+      "interactions": 404,
       "duration": "51:29"
     },
     {
@@ -293,13 +293,13 @@
       "name": "随基漫步 Random Walk",
       "category": "公募基金",
       "company": "兴全基金",
-      "subs": 27820,
-      "delta_7d": 420,
-      "delta_30d": 1685,
+      "subs": 27871,
+      "delta_7d": 471,
+      "delta_30d": 1658,
       "latest_episode": "2042年的养老会是什么样？科幻作家和基金经理聊透养老真相",
       "latest_date": "2026-12-07",
-      "plays": 319,
-      "interactions": 5,
+      "plays": 546,
+      "interactions": 7,
       "duration": "42:06"
     },
     {
@@ -323,13 +323,13 @@
       "name": "燕妮小录",
       "category": "独立节目",
       "company": "燕妮",
-      "subs": 22914,
-      "delta_7d": 56,
+      "subs": 22917,
+      "delta_7d": 59,
       "delta_30d": 212,
       "latest_episode": "110、亏麻了，躺平还是自救？",
       "latest_date": "2026-12-02",
-      "plays": 2963,
-      "interactions": 33,
+      "plays": 3129,
+      "interactions": 40,
       "duration": "38:37"
     },
     {
@@ -338,13 +338,13 @@
       "name": "时间嘉讲",
       "category": "公募基金",
       "company": "嘉实基金",
-      "subs": 19635,
-      "delta_7d": 382,
-      "delta_30d": 1621,
+      "subs": 19683,
+      "delta_7d": 430,
+      "delta_30d": 1632,
       "latest_episode": "人生自在处：如果明天不用上班，你知道自己想做什么吗？",
       "latest_date": "2026-11-30",
-      "plays": 37334,
-      "interactions": 573,
+      "plays": 39008,
+      "interactions": 608,
       "duration": "59:19"
     },
     {
@@ -353,12 +353,12 @@
       "name": "话中有金",
       "category": "其他金融机构",
       "company": "中金资管",
-      "subs": 12120,
-      "delta_7d": 57,
-      "delta_30d": 250,
+      "subs": 12132,
+      "delta_7d": 69,
+      "delta_30d": 251,
       "latest_episode": "EP172 对话华夏基金颜昊轩：解读新能源金属",
       "latest_date": "2026-12-03",
-      "plays": 867,
+      "plays": 923,
       "interactions": 15,
       "duration": "1:17:39"
     },
@@ -368,12 +368,12 @@
       "name": "泰客Talk",
       "category": "公募基金",
       "company": "国泰基金",
-      "subs": 11205,
-      "delta_7d": 251,
-      "delta_30d": 990,
+      "subs": 11257,
+      "delta_7d": 303,
+      "delta_30d": 1039,
       "latest_episode": "Vol 41 做消费投资是“画地为牢”吗？聊聊消费寒冬里的那些积极信号",
       "latest_date": "2026-11-25",
-      "plays": 8218,
+      "plays": 8225,
       "interactions": 523,
       "duration": "54:27"
     },
@@ -383,14 +383,14 @@
       "name": "德邦基金财经列车",
       "category": "公募基金",
       "company": "德邦基金",
-      "subs": 9973,
-      "delta_7d": 10,
-      "delta_30d": 48,
-      "latest_episode": "12月8日财经速递",
-      "latest_date": "2026-12-08",
-      "plays": 3,
+      "subs": 9976,
+      "delta_7d": 13,
+      "delta_30d": 50,
+      "latest_episode": "12月9日财经速递",
+      "latest_date": "2026-12-09",
+      "plays": 4,
       "interactions": 0,
-      "duration": "9:21"
+      "duration": "8:21"
     },
     {
       "podcast_id": "67f777938f7b771017a82ee0",
@@ -403,7 +403,7 @@
       "delta_30d": -13,
       "latest_episode": "养娃这条路，做好财务规划能省多少弯路？",
       "latest_date": "2025-09-17",
-      "plays": 5809,
+      "plays": 5810,
       "interactions": 100,
       "duration": "1:12:50"
     },
@@ -415,10 +415,10 @@
       "company": "易方达基金",
       "subs": 3992,
       "delta_7d": 0,
-      "delta_30d": 2,
+      "delta_30d": 1,
       "latest_episode": "Vol.18 | 越南市场为何快速上涨？——基金经理越南调研感受",
       "latest_date": "2025-11-14",
-      "plays": 4920,
+      "plays": 4921,
       "interactions": 41,
       "duration": "25:02"
     },
@@ -428,9 +428,9 @@
       "name": "养基方程式",
       "category": "公募基金",
       "company": "广发基金",
-      "subs": 3334,
-      "delta_7d": 0,
-      "delta_30d": -5,
+      "subs": 3335,
+      "delta_7d": 1,
+      "delta_30d": -4,
       "latest_episode": "港股科技风起，未来路在何方？| 串台「自由进度条」",
       "latest_date": "2025-12-02",
       "plays": 344,
@@ -445,10 +445,10 @@
       "company": "财通基金",
       "subs": 2481,
       "delta_7d": 2,
-      "delta_30d": 38,
+      "delta_30d": 37,
       "latest_episode": "从购物车到投资账户：“值得买”和“值得投”，中间隔了什么？",
       "latest_date": "2026-11-16",
-      "plays": 5289,
+      "plays": 5294,
       "interactions": 55,
       "duration": "51:35"
     },
@@ -458,14 +458,14 @@
       "name": "好朋友的直播间",
       "category": "公募基金",
       "company": "中泰资管",
-      "subs": 2260,
-      "delta_7d": 56,
-      "delta_30d": 110,
-      "latest_episode": "E46.陈太中 | 白酒周期到底了吗？去库存、硬稀缺与复购信号",
-      "latest_date": "2026-11-25",
-      "plays": 492,
-      "interactions": 6,
-      "duration": "36:14"
+      "subs": 2267,
+      "delta_7d": 63,
+      "delta_30d": 115,
+      "latest_episode": "E47.周旭驰 |医药投资如何求积分？不追爆发，只算长期现金流",
+      "latest_date": "2026-12-08",
+      "plays": 97,
+      "interactions": 0,
+      "duration": "34:02"
     },
     {
       "podcast_id": "68ac193967d32ea07cdeaa15",
@@ -488,12 +488,12 @@
       "name": "投资心得·基金聊天局",
       "category": "公募基金",
       "company": "国投瑞银基金",
-      "subs": 1805,
-      "delta_7d": 1,
+      "subs": 1806,
+      "delta_7d": 2,
       "delta_30d": 22,
       "latest_episode": "EP.17 资产配置的软肋，在人心里｜一次真实的对抗式审查",
       "latest_date": "2026-11-18",
-      "plays": 390,
+      "plays": 391,
       "interactions": 7,
       "duration": "57:16"
     },
@@ -575,7 +575,6 @@
   ],
   "trend": {
     "dates": [
-      "2026-10-09",
       "2026-10-10",
       "2026-10-11",
       "2026-10-12",
@@ -634,14 +633,14 @@
       "2026-12-05",
       "2026-12-06",
       "2026-12-07",
-      "2026-12-08"
+      "2026-12-08",
+      "2026-12-09"
     ],
     "series": [
       {
         "podcast_id": "611719d3cb0b82e1df0ad29e",
         "name": "无人知晓",
         "data": [
-          1875561,
           1878149,
           1880858,
           1883368,
@@ -700,14 +699,14 @@
           1942098,
           1943081,
           1944220,
-          1945541
+          1945541,
+          1946390
         ]
       },
       {
         "podcast_id": "6022a180ef5fdaddc30bb101",
         "name": "商业就是这样",
         "data": [
-          840457,
           841110,
           841539,
           842067,
@@ -766,14 +765,14 @@
           860926,
           861051,
           861230,
-          861414
+          861414,
+          861547
         ]
       },
       {
         "podcast_id": "6388760f22567e8ea6ad070f",
         "name": "面基",
         "data": [
-          732354,
           733273,
           734052,
           734674,
@@ -832,14 +831,14 @@
           757904,
           758187,
           758528,
-          759112
+          759112,
+          759694
         ]
       },
       {
         "podcast_id": "61dd99a47b29652ff572257b",
         "name": "起朱楼宴宾客",
         "data": [
-          453306,
           453755,
           454251,
           454734,
@@ -898,14 +897,14 @@
           469488,
           469640,
           469836,
-          470058
+          470058,
+          470313
         ]
       },
       {
         "podcast_id": "66ed1e69dbf9bb012f843e39",
         "name": "大方谈钱",
         "data": [
-          257096,
           257337,
           257556,
           257813,
@@ -964,14 +963,14 @@
           268645,
           268794,
           269000,
-          269188
+          269188,
+          269320
         ]
       },
       {
         "podcast_id": "646d6bfa53a5e5ea14e69c7c",
         "name": "厚雪长波",
         "data": [
-          193262,
           193597,
           193813,
           194077,
@@ -1030,14 +1029,14 @@
           210412,
           210727,
           211105,
-          211440
+          211440,
+          211659
         ]
       },
       {
         "podcast_id": "64b0bfde585daadfc82f3b12",
         "name": "投资ABC",
         "data": [
-          192974,
           193403,
           193713,
           194087,
@@ -1096,14 +1095,14 @@
           208312,
           208518,
           208754,
-          209052
+          209052,
+          209254
         ]
       },
       {
         "podcast_id": "6543750424e7ad2107e8b0b5",
         "name": "听懂涨声",
         "data": [
-          183602,
           183875,
           184497,
           185282,
@@ -1162,14 +1161,14 @@
           200511,
           200699,
           201074,
-          201525
+          201525,
+          201723
         ]
       },
       {
         "podcast_id": "610d156f5df6959814391430",
         "name": "中金研究院",
         "data": [
-          188010,
           188158,
           188281,
           188423,
@@ -1228,14 +1227,14 @@
           196935,
           197067,
           197235,
-          197469
+          197469,
+          197601
         ]
       },
       {
         "podcast_id": "66594e8894977a26ef2c7823",
         "name": "中欧基金",
         "data": [
-          153480,
           153628,
           153739,
           153889,
@@ -1294,12 +1293,14 @@
           184626,
           184772,
           184911,
-          185128
+          185128,
+          185313
         ]
       }
     ]
   },
   "reports": [
+    "播客监控日报_2026-12-09.xlsx",
     "播客监控日报_2026-12-08.xlsx",
     "播客监控日报_2026-12-07.xlsx",
     "播客监控日报_2026-12-06.xlsx",
