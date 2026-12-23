@@ -1,16 +1,5 @@
 [
   {
-    "run_at": "2026-11-23 10:06:56",
-    "status": "success",
-    "success_count": 38,
-    "failed_count": 0,
-    "skipped_count": 0,
-    "failed_podcasts": [],
-    "report_path": "reports/播客监控日报_2026-11-23.xlsx",
-    "error": null,
-    "duration_seconds": 74.3
-  },
-  {
     "run_at": "2026-11-24 13:41:58",
     "status": "success",
     "success_count": 38,
@@ -328,5 +317,16 @@
     "report_path": "reports/播客监控日报_2026-12-22.xlsx",
     "error": null,
     "duration_seconds": 74.4
+  },
+  {
+    "run_at": "2026-12-23 09:54:58",
+    "status": "success",
+    "success_count": 38,
+    "failed_count": 0,
+    "skipped_count": 0,
+    "failed_podcasts": [],
+    "report_path": "reports/播客监控日报_2026-12-23.xlsx",
+    "error": null,
+    "duration_seconds": 74.3
   }
 ]
